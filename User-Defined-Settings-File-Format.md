@@ -2,7 +2,7 @@ This conforms to the YAML v1.2 [specification](https://yaml.org/spec/1.2/spec.ht
 
 Some the standard usages are lists that may be defined with square brackets or indented lists as shown below.
 ```YAML
-  list_name: [value1, value2, value3]
+list_name: [value1, value2, value3]
 ```
 or 
 ```YAML
