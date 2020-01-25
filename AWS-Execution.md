@@ -12,7 +12,9 @@ Please see the SageMaker instance type pricing [here](https://aws.amazon.com/sag
 ### Deploying a SageMaker Notebook Instance
 All of the work in this project is accessed through [Jupyter Notebooks](https://jupyter.org/) running on SageMaker.  If you are new to Jupyter and would like to learn more, [here](https://www.dataquest.io/blog/jupyter-notebook-tutorial/) is a good tutorial.  
 
-To deploy the notebook please view and follow the this [video](https://youtu.be/TRUCNy5Eqjc).
+To deploy the notebook please view and follow the this [video](https://youtu.be/TouZI9p9nUc).  Once you have followed this video, you should see the contents of this repo.
+
+
 
 
 ## Starting SageMaker
