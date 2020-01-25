@@ -1,4 +1,5 @@
-This project can be executed directly from within the Jupyter notebooks for each stage of the project.  Due to the time required to train the model, it is recommended that a GPU is used.  Here are the steps to get running on AWS.
+This project can be executed directly from within the Jupyter notebooks for each stage of the project.  Due to the time required to train the model, it is recommended that a GPU is used.  Here are the steps to get running on AWS.   
+Also note there is a number of YouTube videos that support this repo, which can be found [here](https://www.youtube.com/playlist?list=PLJtqqeC4KrwQos6A3uMbZloJgM54R0H12).
 
 ## Setting up AWS Environment
 ### Getting AWS Account
