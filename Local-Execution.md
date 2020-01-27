@@ -13,6 +13,7 @@ The following instructions are written for a Windows environment but should be e
    conda create -n conda_pytorch_p36 python=3.6.5 
    conda activate conda_pytorch_p36
    conda install pytorch
+   conda install jupyter
    ```
    
 1. [OPTIONAL] Activate the virtual environment.
