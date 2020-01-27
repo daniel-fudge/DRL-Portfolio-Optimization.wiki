@@ -5,9 +5,9 @@ The following instructions are written for a Windows environment but should be e
    git clone https://github.com/daniel-fudge/DRL-Portfolio-Optimization.git
    ```
 
-1. [OPTIONAL] Install [Anaconda3](https://www.anaconda.com/distribution/).
+1. Install [Anaconda3](https://www.anaconda.com/distribution/).
 
-1. [OPTIONAL] Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.  Also we are creating a ipython kernel named `conda_pytorch_p36` to match the AWS kernel name.  This simply eliminates the need to select the AWS kernel when opening the notebook on AWS SageMaker.
+1. Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.  Also we are creating a ipython kernel named `conda_pytorch_p36` to match the AWS kernel name.  This simply eliminates the need to select the AWS kernel when opening the notebook on AWS SageMaker.
    ```shell script
    conda update conda
    conda create -n pytorch_p36 python=3.6.5 
@@ -18,7 +18,7 @@ The following instructions are written for a Windows environment but should be e
    ipython kernel install --name=conda_pytorch_p36
    ```
    
-1. [OPTIONAL] Activate the virtual environment.
+1. Activate the virtual environment if not already activated.  Note the above steps only need to be executed once.  After initial setup you can start at this step.
    ```shell script
    conda activate pytorch_p36
    ```
