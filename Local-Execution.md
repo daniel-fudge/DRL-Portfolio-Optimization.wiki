@@ -16,6 +16,7 @@ The following instructions are written for a Windows environment but should be e
    conda install matplotlib
    conda install pandas
    conda install pandas-datareader
+   conda install pyyaml
    conda install jupyter
    conda install ipykernel
    ipython kernel install --name=conda_pytorch_p36
