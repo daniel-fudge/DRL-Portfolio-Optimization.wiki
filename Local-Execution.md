@@ -7,13 +7,15 @@ The following instructions are written for a Windows environment but should be e
 
 1. [OPTIONAL] Install [Anaconda3](https://www.anaconda.com/distribution/).
 
-1. [OPTIONAL] Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.
+1. [OPTIONAL] Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.  Also we are creating a ipython kernel named `conda_pytorch_p36` to match the AWS kernel name.  This simply eliminates the need to select the AWS kernel when opening the notebook on AWS SageMaker.
    ```shell script
    conda update conda
-   conda create -n conda_pytorch_p36 python=3.6.5 
-   conda activate conda_pytorch_p36
+   conda create -n pytorch_p36 python=3.6.5 
+   conda activate pytorch_p36
    conda install pytorch
    conda install jupyter
+   conda install ipykernel
+   ipython kernel install --name=conda_pytorch_p36
    ```
    
 1. [OPTIONAL] Activate the virtual environment.
