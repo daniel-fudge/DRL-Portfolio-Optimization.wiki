@@ -1,11 +1,13 @@
-1. Clone repo to PC.
+The following instructions are written for a Windows environment but should be extremely similar for Linux or OS X.
+
+1. Clone repo to PC.  If you don't have git installed, you can get it [here](https://git-scm.com/).
    ```shell script
    git clone https://github.com/daniel-fudge/DRL-Portfolio-Optimization.git
    ```
 
 1. [OPTIONAL] Install [Anaconda3](https://www.anaconda.com/distribution/).
 
-1. [OPTIONAL] Create a virtual environment.
+1. [OPTIONAL] Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.
    ```shell script
    conda update conda
    conda create -n pytorch_p36 python=3.7 
