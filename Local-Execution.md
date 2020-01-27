@@ -13,6 +13,9 @@ The following instructions are written for a Windows environment but should be e
    conda create -n pytorch_p36 python=3.6.5 
    conda activate pytorch_p36
    conda install pytorch
+   conda install matplotlib
+   conda install pandas
+   conda install pandas-datareader
    conda install jupyter
    conda install ipykernel
    ipython kernel install --name=conda_pytorch_p36
