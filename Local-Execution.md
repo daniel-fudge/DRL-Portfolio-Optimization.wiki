@@ -10,8 +10,8 @@ The following instructions are written for a Windows environment but should be e
 1. [OPTIONAL] Create a virtual environment.  Please see this [site](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for more conda environment information.
    ```shell script
    conda update conda
-   conda create -n pytorch_p36 python=3.7 
-   conda activate pytorch_p36
+   conda create -n conda_pytorch_p36 python=3.6.5 
+   conda activate conda_pytorch_p36
    conda install pytorch
    ```
    
