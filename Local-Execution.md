@@ -14,6 +14,7 @@ The following instructions are written for a Windows environment but should be e
    conda activate pytorch_p36
    conda install pytorch
    conda install matplotlib
+   conda install seaborn
    conda install pandas
    conda install pandas-datareader
    conda install pyyaml
