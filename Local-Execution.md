@@ -12,14 +12,15 @@ The following instructions are written for a Windows environment but should be e
    conda update conda
    conda create -n pytorch_p36 python=3.6.5 
    conda activate pytorch_p36
-   conda install pytorch
+   conda install ipykernel
+   conda install jupyter
    conda install matplotlib
-   conda install seaborn
    conda install pandas
    conda install pandas-datareader
+   conda install pytorch
    conda install pyyaml
-   conda install jupyter
-   conda install ipykernel
+   conda install scikit-learn
+   conda install seaborn
    ipython kernel install --name=conda_pytorch_p36
    ```
    
