@@ -21,6 +21,7 @@ The following instructions are written for a Windows environment but should be e
    conda install pyyaml
    conda install scikit-learn
    conda install seaborn
+   pip install sagemarker
    ipython kernel install --name=conda_pytorch_p36
    ```
    
