@@ -2,7 +2,6 @@
 * [Settings File](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/Settings-File-Format)
 * [AWS Execution](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/AWS-Execution)
 * [Local Execution](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/Local-Execution)
-* [Data Preparation](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/Data-Preparation)
 * [LSTM Development](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/LSTM-Development)
 * [DDPG Training](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/DDPG-Training)
 * [Results](https://github.com/daniel-fudge/DRL-Portfolio-Optimization/wiki/Results)
